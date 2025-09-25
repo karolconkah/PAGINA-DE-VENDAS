@@ -1,0 +1,197 @@
+:root {
+--main-color: #d3ad7f;
+--green: #03300b;
+--bg: #03300b;
+--border: 0.1rem solid rgba(255,255, 255, 0.3);
+font-size: 10px;
+
+}
+
+*
+{
+    margin: 0;
+    padding: 0 ;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+    transition: 0.2s linear;
+     font-family: "Roboto", sans-serif;
+}
+body {
+    background-color: #055514;
+}
+
+section{
+    padding: 3rem 2rem;
+    margin: 0% auto;
+    max-width: 1200px;
+
+}
+.header {
+    position: fixed;
+    top: 0%;
+    left: 0%;
+    right: 0%;
+    z-index: 99;
+    border-bottom: var(--border);
+}
+
+.header section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+
+
+}
+
+
+.navbar a {
+    margin: 0 1rem;
+    font-size: 1.8rem;
+    color: #fff;
+
+}
+
+.navbar a:hover {
+    color: var(--main-color);
+    border-bottom: 0.1rem solid var(--main-color);
+    padding-bottom: 0.5;
+    font-size: 2.0rem;
+
+
+
+}
+.icons img{
+    margin: 1rem;
+    cursor: pointer;
+}
+
+.icons img:hover {
+    width: 40px;
+    height: 40px;
+}
+
+
+.main{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    background: var(--green);
+    padding: 100px;
+
+}
+
+.headline{
+    margin-left: 10%;
+    flex: 40%;
+    /* border: 1px solid black; */
+
+}
+
+.contact-btn{
+    display: inline-block;
+    background: #055514;
+    padding: 20px;
+    color: white;
+    text-transform: uppercase;
+    border-radius: 5px;
+    text-decoration: none;
+    
+
+}
+.contact-btn:hover{
+    background: #12db37;
+}
+.headline p{
+color: white;
+text-align: left;
+font-weight: 500;
+font-size: 20px;
+}
+
+.headline h2{
+font-weight: 900;
+font-size: 20px;
+color: white;
+padding: 0%;
+margin: 0%;
+}
+
+.img-deadline{
+    margin-right: 10%;
+    flex: 40%;
+    /* border: 1px solid deeppink;*/
+    text-align: center;
+
+
+}
+
+h2 {
+    font-weight: 900;
+font-size: 20px;
+color: white;
+padding: 0%;
+margin: 0%;
+text-align: center;
+}
+
+.elemento {
+    display: inline-block;
+    width: 50%;
+    padding: 20px;
+    margin: 1%;
+    border: 1px solid #12db37;
+    border-radius: 10px;
+    cursor: pointer;
+    text-align: center;
+    justify-content: center;
+    margin-left: 23%;
+    
+}
+
+.elemento h3, p {
+    font-size: 20px;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+}
+
+.foto{
+    width: 350px;
+    height: 350px;
+}
+
+.container {
+    text-align: center;
+    justify-content: center;
+}
+
+footer{
+    margin-top: 100px;
+    height: 255px;
+    background-image: linear-gradient(180deg, #055514, #055514, #055514(6, 66, 3));
+    text-align: center;
+    border-top: 5px solid #fcfcfc;
+}
+
+.logo-rodape{
+    padding: 100px;
+
+}
+
+.agencia{
+    font-family: 'Lobster' , cursive;
+    color: white;
+    font-size: 34px;
+
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+
+}
